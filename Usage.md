@@ -56,6 +56,10 @@ The expected data for the operation. In the case of reads and writes, this is a 
 
 The thread id of the instruction.
 
+## Configuration File Format
+
+TODO
+
 ## RTSim Usage
 
 TODO
