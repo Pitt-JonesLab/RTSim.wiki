@@ -38,7 +38,7 @@ The address is a 64 bit hex value representing the main address of the operation
 
 Opcode2 gives some additional information to the P, T, and S opcodes:
 
-- P: Bitwise operation (AND, OR, XOR, ...), RC (RowClone)
+- P: AND, OR, XOR, RC (RowClone)
 - T: Write direction, write length
 - S: Shift direction, shift length
 
@@ -46,7 +46,7 @@ Opcode2 gives some additional information to the P, T, and S opcodes:
 
 Address2 represents the secondary address for P operations:
 
-- P: RC destination, Bitwise operation destination
+- P: RowClone or PIM destination
 
 ### Data
 
@@ -54,7 +54,7 @@ The expected data for the operation. In the case of reads and writes, this is a 
 
 ### Thread
 
-The thread id of the instruction.
+The thread id of the instruction. This value does not currently have a purpose.
 
 ## Configuration File Format
 
